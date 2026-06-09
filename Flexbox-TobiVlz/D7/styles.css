@@ -1,0 +1,10 @@
+.fila{
+    display: flex;
+    align-items: flex-start;
+    height: 200px;
+    
+}
+.caja-especial{
+    display: flex;
+align-self: stretch;
+}

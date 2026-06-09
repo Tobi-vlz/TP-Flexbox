@@ -1,0 +1,17 @@
+.caja-chica {
+    height: 60px;
+    display: flex;
+ justify-content: center;
+}
+
+.caja-grande {
+    height: 150px;
+    display: flex;
+ justify-content: center;
+}
+
+.caja-mediana {
+    height: 100px;
+    display: flex;
+ justify-content: center;
+}
